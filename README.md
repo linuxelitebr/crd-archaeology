@@ -56,7 +56,7 @@ The logs showed:
 
 ```text
 Failed to connect to http://aap/api/gateway/v1/jwt_key/
-HTTPConnectionPool(host='proxyexterno.corp', port=8080)
+HTTPConnectionPool(host='proxy.corp', port=8080)
 ```
 
 The application was trying to reach an **internal cluster service** through an **external corporate proxy**.
@@ -98,7 +98,7 @@ Example:
 
 ```text
 requests.get('http://aap/api/gateway/v1/jwt_key/')
-→ using proxyexterno:8080
+→ using proxy.corp:8080
 → ProxyError
 ```
 
@@ -377,9 +377,9 @@ oc explain automationcontroller.spec.task_extra_env
 ```yaml
 web_extra_env: |
   - name: HTTP_PROXY
-    value: http://proxyexterno:8080
+    value: http://proxy.corp:8080
   - name: HTTPS_PROXY
-    value: http://proxyexterno:8080
+    value: http://proxy.corp:8080
   - name: NO_PROXY
     value: localhost,127.0.0.1,aap,.svc,.cluster.local,kubernetes.default.svc
 ```
