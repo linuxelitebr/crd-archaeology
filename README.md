@@ -2,7 +2,7 @@
 
 This repository accompanies the article:
 
-**“You Can Configure Almost Any Kubernetes Operator If You Can Read Its CRD”**
+**“[You Can Configure Almost Any Kubernetes Operator If You Can Read Its CRD](https://linuxelite.com.br/blog/configure-kubernetes-operators-by-reading-their-crd/)”**
 
 The goal is not to teach a specific product.
 
