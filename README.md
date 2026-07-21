@@ -98,8 +98,8 @@ Example:
 
 ```text
 requests.get('http://aap/api/gateway/v1/jwt_key/')
-  using proxy.corp:8080
-  ProxyError
+ > using proxy.corp:8080
+ > ProxyError
 ```
 
 This tells us:
